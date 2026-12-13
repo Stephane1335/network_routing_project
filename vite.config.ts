@@ -4,7 +4,7 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/network_routing_scientific/", // GitHub Pages project path
+  base: "/network_routing_project/", // GitHub Pages project path
   build: {
     chunkSizeWarningLimit: 600, // recharts alone is ~510 kB minified
     rollupOptions: {

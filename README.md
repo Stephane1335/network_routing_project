@@ -8,7 +8,7 @@ It is a single, state-driven React + TypeScript app. Nine synchronized views sho
 
 ```bash
 npm install
-npm run dev        # http://localhost:5173/network_routing_scientific/
+npm run dev        # http://localhost:5173/network_routing_project/
 npm test           # Vitest verification suite (C1–C4, B1–B5)
 npm run build      # type-check (tsc -b) + production bundle in dist/
 npm run deploy     # publish dist/ to GitHub Pages (gh-pages)
